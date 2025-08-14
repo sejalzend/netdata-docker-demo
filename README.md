@@ -1,10 +1,10 @@
 # Monitor System Resources Using Netdata
 
-## Objective
+## 🌻  Objective
 
 Install Netdata via Docker and visualize system performance metrics (CPU, memory, disk, Docker containers).
 
-## Steps Completed
+## 🌱 Steps Completed
 
 ### 1. Install Netdata with Docker
 
@@ -42,7 +42,7 @@ Saved screenshots of:
 
 - CPU/Memory charts
 
-## :plant:  Key Learnings
+## 🌟 Key Learnings
 
 - Netdata provides real-time monitoring with zero configuration.
 
@@ -50,4 +50,5 @@ Saved screenshots of:
 
 - Auto-detects running services (Docker, apps, system metrics)
 
+You’ve just leveled up your monitoring skills with Netdata! 🚀📊 Now you can spy on your system like a pro 🕵️🔍
 
